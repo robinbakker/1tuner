@@ -2,6 +2,10 @@
 
 Historical updates to [1tuner.com](https://1tuner.com), newest first. 🚀
 
+## Nov 18, 2026: 3.3.1
+
+- Updated packages.
+
 ## Oct 28, 2026: 3.3.0
 
 🔀 Playlists
